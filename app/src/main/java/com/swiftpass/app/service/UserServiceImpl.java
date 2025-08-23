@@ -12,7 +12,7 @@ import com.swiftpass.app.model.Users;
 import com.swiftpass.app.repository.UserRepository;
 
 @Service
-public class UserServiceInpl implements UserService {
+public class UserServiceImpl implements UserService {
 
     @Autowired
     UserRepository userRepo;
