@@ -22,6 +22,7 @@ public class UserController {
 	{
 		try 
 		{
+
 			Users user = userservice.addUser(u);
 			return new ResponseEntity<Users>(user, HttpStatus.CREATED);
 		} 
